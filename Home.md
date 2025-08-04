@@ -6,8 +6,8 @@ A.1 Visit Log (Manual Notes)
 Markdown
 
 ### Visit Log
-- July 27, 2025 - Solo walk, sunny
-- August 3, 2025 - Took kids, picnic (Example of future date)
+- July 27,2025 - Solo walk, sunny
+- August 4,2025 - Solo walk, merky
 
 A.2 Feature Roadmap
 * List of ideas you want to add in the future:
