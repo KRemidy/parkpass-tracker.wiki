@@ -9,6 +9,7 @@ Markdown
 - July 27,2025 - Solo walk, sunny
 - August 4,2025 - Solo walk, merky
 - August 11,2025 - Solo walk, light rain; air golf route
+- August 28,2025 - Solo walk, long path; gnats attack mid route
 
 A.2 Feature Roadmap
 * List of ideas you want to add in the future:
